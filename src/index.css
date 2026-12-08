@@ -1,0 +1,461 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #190A10;
+  color: #F5EBDD;
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Navbar */
+
+
+/* Attractive Navbar */
+
+.molly-navbar {
+  background: #350D1B;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(198, 154, 104, 0.3);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.molly-logo {
+  color: #F5EBDD;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.molly-logo span {
+  color: #C69A68;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.navbar-links .nav-link {
+  color: #F5EBDD !important;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar-links .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #C69A68;
+  left: 0;
+  bottom: -8px;
+  transition: 0.3s;
+}
+
+.navbar-links .nav-link:hover {
+  color: #C69A68 !important;
+}
+
+.navbar-links .nav-link:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .navbar-links {
+    gap: 30px;
+  }
+
+  .navbar-links .nav-link {
+    font-size: 15px;
+  }
+}
+
+
+/* Hero Section */
+
+.hero-section {
+  min-height: 570px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(35, 5, 16, 0.96),
+      rgba(53, 13, 27, 0.78),
+      rgba(53, 13, 27, 0.25)
+    ),
+    url('https://img.magnific.com/free-photo/view-3d-cinema-theatre-room_23-2151066991.jpg?semt=ais_hybrid&w=740&q=80');
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.hero-tag,
+.section-tag {
+  color: #C69A68;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 6vw, 70px);
+  font-weight: 700;
+  margin: 22px 0;
+  line-height: 1.2;
+  color: #F5EBDD;
+}
+
+.hero-content h1 span {
+  color: #C69A68;
+}
+
+.hero-content p {
+  color: #E1CED1;
+  font-size: 16px;
+  max-width: 520px;
+  line-height: 1.8;
+}
+
+.explore-btn {
+  display: inline-block;
+  background: #C69A68;
+  color: #250B14;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #E0BB8D;
+  color: #250B14;
+  transform: translateY(-3px);
+}
+
+/* Movie Section */
+
+.movie-section {
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  margin-top: 12px;
+  color: #F5EBDD;
+}
+
+.section-heading p {
+  color: #C7AFB5;
+  margin-top: 10px;
+}
+
+/* Category Cards */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.category-card {
+  background: #350D1B;
+  border: 1px solid rgba(198, 154, 104, 0.2);
+  border-radius: 12px;
+  padding: 35px 25px;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  border-color: #C69A68;
+}
+
+.category-card h3 {
+  color: #D9AD82;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+}
+
+.category-card p {
+  color: #D0BFC3;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+/* Movie Grid */
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.movie-card {
+  background: #2A0D18;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(198, 154, 104, 0.18);
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  border-color: #C69A68;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.movie-poster {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+}
+
+.movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.movie-card:hover .movie-poster img {
+  transform: scale(1.06);
+}
+
+.poster-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(35, 5, 16, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.poster-overlay span {
+  color: #E0BB8D;
+  font-weight: 700;
+}
+
+.movie-card:hover .poster-overlay {
+  opacity: 1;
+}
+
+.movie-info {
+  padding: 18px;
+}
+
+.movie-info h5 {
+  color: #F5EBDD;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.movie-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #D9AD82;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.movie-info p {
+  color: #C7AFB5;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .hero-section,
+  .hero-overlay {
+    min-height: 480px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .molly-logo {
+    font-size: 20px;
+  }
+
+  .molly-navbar .container {
+    gap: 12px;
+  }
+
+  .movie-poster {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-poster {
+    height: 380px;
+  }
+}
+
+
+.reset-search-btn {
+  padding: 14px 22px;
+  background: transparent;
+  color: #C69A68;
+  border: 1px solid #C69A68;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.reset-search-btn:hover {
+  background: #350D1B;
+}
+
+@media (max-width: 480px) {
+  .movie-search {
+    flex-wrap: wrap;
+  }
+
+  .movie-search input {
+    width: 100%;
+  }
+}
+
+
+/* Highlighted Movie Search Bar */
+
+.movie-search {
+  display: flex;
+  gap: 14px;
+  max-width: 850px;
+  width: 100%;
+  margin: 35px auto 50px;
+  padding: 10px;
+  background: #350D1B;
+  border: 2px solid #C69A68;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(198, 154, 104, 0.18);
+}
+
+.movie-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 20px 22px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #F5EBDD;
+  font-size: 17px;
+}
+
+.movie-search input::placeholder {
+  color: #C7AFB5;
+  font-size: 16px;
+}
+
+.movie-search:focus-within {
+  box-shadow: 0 0 0 4px rgba(198, 154, 104, 0.15);
+}
+
+.movie-search button {
+  padding: 18px 38px;
+  background: #C69A68;
+  color: #250B14;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-search button:hover {
+  background: #E0BB8D;
+  transform: scale(1.03);
+}
+
+.movie-search .reset-search-btn {
+  background: transparent;
+  color: #C69A68;
+  border: 1px solid #C69A68;
+}
+
+.movie-search .reset-search-btn:hover {
+  background: #641C32;
+}
+
+@media (max-width: 480px) {
+  .movie-search {
+    flex-direction: column;
+  }
+
+  .movie-search input,
+  .movie-search button {
+    width: 100%;
+  }
+}
+
+
